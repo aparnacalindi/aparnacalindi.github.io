@@ -1,6 +1,7 @@
 // Site-specific styles, added on top of Not Pure Poole.
 
 .container {
+  position: relative;
   display: flex;
   min-height: 100vh;
 }
@@ -43,6 +44,20 @@
 
 .page-title + p + h2 {
   margin-top: 1.5rem;
+}
+
+// Bottom right corner of every page
+.thanks {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1rem;
+  font-size: .8rem;
+  text-decoration: none;
+
+  &:hover,
+  &:focus {
+    text-decoration: underline;
+  }
 }
 
 // Sidebar

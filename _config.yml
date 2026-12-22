@@ -14,6 +14,9 @@ author:
   name: Aparna Calindi
   url: https://aparnacalindi.github.io/
 
+# "Thanks" link in the bottom right corner
+thanks_url: https://people.cs.umass.edu/~vviswanathan/
+
 plugins:
   - jekyll-redirect-from
   - jekyll-seo-tag
