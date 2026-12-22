@@ -1,0 +1,7 @@
+# "icon" is the name of a file in _includes/icons/.
+- title: Google Scholar
+  url: https://scholar.google.com/citations?user=IDp-SAMAAAAJ&hl=en
+  icon: googlescholar
+- title: LinkedIn
+  url: https://www.linkedin.com/in/aparna-calindi/
+  icon: linkedin

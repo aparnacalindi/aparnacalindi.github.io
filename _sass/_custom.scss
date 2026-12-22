@@ -1,0 +1,219 @@
+// Site-specific styles, added on top of Not Pure Poole.
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.page {
+  font-family: var(--body-font);
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 2rem 5rem 5rem;
+
+  main,
+  .footer {
+    max-width: 760px;
+  }
+
+  a {
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      text-decoration: underline;
+    }
+  }
+}
+
+.page h2 {
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  font-size: 1.875rem;
+}
+
+.page-title {
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+.page-title + p + h2 {
+  margin-top: 1.5rem;
+}
+
+// Sidebar
+
+.sidebar-left {
+  position: sticky;
+  top: 0;
+  flex: 0 0 35%;
+  max-width: 27rem;
+  height: 100vh;
+  padding: 2rem 2.5rem;
+  overflow-y: auto;
+  color: #fff;
+  background: linear-gradient(to bottom, #323232, #0e0e0e);
+}
+
+.masthead a:hover,
+.masthead a:focus {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.avatar-image {
+  width: 100%;
+  max-width: 19rem;
+  max-height: 42vh;
+  aspect-ratio: 1 / 1.03;
+  margin: 0 auto 1.5rem;
+  object-fit: cover;
+  object-position: 50% 45%;
+  border-radius: 4px;
+}
+
+.masthead-title {
+  font-family: Arial, sans-serif;
+  font-size: clamp(2.5rem, 4.6vw, 3.6rem);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.masthead-email {
+  margin: 1rem 0;
+  font-size: clamp(1rem, 1.9vw, 1.5rem);
+  font-weight: 300;
+  opacity: .75;
+  hyphens: none;
+}
+
+.navigation a {
+  display: block;
+  font-size: 1.2rem;
+  line-height: 1.8;
+
+  &.active {
+    font-weight: 700;
+  }
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.75rem;
+
+  a {
+    line-height: 0;
+    opacity: .85;
+
+    &:hover,
+    &:focus {
+      opacity: 1;
+    }
+  }
+}
+
+// Education and experience
+
+.timeline-entry {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+// Fixed width keeps the text lined up between rows
+.timeline-dates {
+  min-width: 6.25rem;
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.honors .timeline-entry {
+  margin-bottom: .75rem;
+}
+
+.publication {
+  margin-bottom: 2rem;
+}
+
+// Resume
+
+.cv-callout {
+  padding: 1.25rem 1.5rem 2rem;
+  text-align: center;
+  background: #f8f8f8;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  h2 {
+    margin: 0 0 .5rem;
+    font-size: 1.25rem;
+  }
+}
+
+.cv-button {
+  display: inline-block;
+  padding: .5rem 1.3rem;
+  font-weight: 600;
+  border: 1px solid #333;
+  border-radius: 999px;
+
+  &:hover,
+  &:focus {
+    color: #fff;
+    text-decoration: none !important;
+    background: #333;
+  }
+}
+
+.cv-preview {
+  display: block;
+  width: 100%;
+  aspect-ratio: 8.5 / 11;
+  margin-top: 2rem;
+}
+
+// Phones: the sidebar becomes a header above the page
+
+@media (max-width: $md-width) {
+  .container {
+    display: block;
+  }
+
+  .sidebar-left {
+    position: static;
+    max-width: none;
+    height: auto;
+    padding: 2rem 1.5rem;
+  }
+
+  .avatar-image {
+    width: 12rem;
+  }
+
+  .navigation {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .content {
+    width: auto;
+    padding: 2rem 1.5rem;
+  }
+
+  .timeline-entry {
+    gap: 1rem;
+  }
+
+  // Phone browsers do not show embedded PDFs
+  .cv-preview {
+    display: none;
+  }
+}

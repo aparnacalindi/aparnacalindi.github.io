@@ -1,0 +1,7 @@
+{% assign paper = include.paper %}
+{% assign shown = paper.first_authors %}{% if paper.authors.size <= 4 %}{% assign shown = paper.authors.size %}{% endif %}
+<section class="publication">
+  <a href="{{ paper.url }}" target="_blank" rel="noopener"><strong>{{ paper.title }}</strong></a><br>
+  {% for author in paper.authors limit: shown %}{% if author == site.author.name %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% if paper.first_authors > 1 and forloop.index <= paper.first_authors %}*{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% if shown < paper.authors.size %} et al.{% endif %}<br>
+  {{ paper.journal }}, {{ paper.date | date: "%Y" }}
+</section>

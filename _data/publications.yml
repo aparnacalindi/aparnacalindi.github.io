@@ -1,0 +1,70 @@
+# Listed in this order, newest first.
+# "first_authors" is how many authors share first authorship. The page shows
+# only those names, followed by "et al.", unless a paper has 4 or fewer authors,
+# in which case it lists everyone.
+# Joint first authors (2 or more) get an asterisk for equal contribution.
+- title: The differentiation and function of heterogeneous thymic dendritic cell subsets require signals provided by distinct thymocyte cell types
+  first_authors: 3
+  authors:
+  - Jayashree Srinivasan
+  - Colin R. Moore
+  - Aparna Calindi
+  - Bryan R. Helm
+  - Yilin Yang
+  - John F. Moore
+  - Hilary J. Selden
+  - Cody N. Heiser
+  - Qi Liu
+  - Ken S. Lau
+  - Lauren I. R. Ehrlich
+  journal: Nature Immunology
+  date: 2026-01-08
+  url: https://www.nature.com/articles/s41590-025-02371-9
+
+- title: Coordinated changes in stromal and hematopoietic cells that define the perinatal to juvenile transition in the mouse thymus
+  first_authors: 5
+  authors:
+  - Anusha Vasudev
+  - Colin R. Moore
+  - Aparna Calindi
+  - Seung Woo Kang
+  - Bryan R. Helm
+  - Jayashree Srinivasan
+  - Siddhartha Shah
+  - Erin Baker
+  - Ruiting Zong
+  - Nandini Singarapu
+  - Scott Casey
+  - Andrew N. Macintyre
+  - Ken S. Lau
+  - Laura P. Hale
+  - Qi Liu
+  - Nancy R. Manley
+  - Lauren I. R. Ehrlich
+  - Ellen R. Richie
+  journal: Cell Reports
+  date: 2025-12-25
+  url: https://www.cell.com/cell-reports/fulltext/S2211-1247(25)01449-4
+
+- title: Intrathymic Regulation of Dendritic Cell Subsets and Their Contributions to Central Tolerance
+  first_authors: 1
+  authors:
+  - Aparna Calindi
+  - Lauren I. R. Ehrlich
+  journal: Immunological Reviews
+  date: 2025-05-28
+  url: https://onlinelibrary.wiley.com/doi/full/10.1111/imr.70039
+
+- title: Quantifying the Oligomeric States of Membrane Proteins in Cells through Super-Resolution Localizations
+  first_authors: 2
+  authors:
+  - Xihong Xie
+  - Yu-Shan Cheng
+  - Meng-Hsuan Wen
+  - Aparna Calindi
+  - Karen Yang
+  - Chi-Wei Chiu
+  - Tai-Yen Chen
+  journal: The Journal of Physical Chemistry B
+  date: 2018-11-01
+  url: https://pubs.acs.org/doi/abs/10.1021/acs.jpcb.8b10402

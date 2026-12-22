@@ -1,0 +1,31 @@
+---
+layout: page
+title: Publications
+description: "Preprints and articles by Aparna Calindi."
+permalink: /publications/
+redirect_from:
+  - /papers/
+---
+{% comment %} A paper goes in the first section when Aparna is among its first authors. {% endcomment %}
+{% capture first_author %}{% endcapture %}
+{% capture other %}{% endcapture %}
+{% for paper in site.data.publications %}
+  {% assign is_first = false %}
+  {% for author in paper.authors limit: paper.first_authors %}
+    {% if author == site.author.name %}{% assign is_first = true %}{% endif %}
+  {% endfor %}
+  {% capture entry %}{% include publication.html paper=paper %}{% endcapture %}
+  {% if is_first %}
+    {% assign first_author = first_author | append: entry %}
+  {% else %}
+    {% assign other = other | append: entry %}
+  {% endif %}
+{% endfor %}
+
+<p>* denotes equal contribution</p>
+
+<h2>First/Co-first Author</h2>
+{{ first_author }}
+
+<h2>Other Publications</h2>
+{{ other }}

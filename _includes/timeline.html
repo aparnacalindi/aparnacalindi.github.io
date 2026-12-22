@@ -1,0 +1,12 @@
+<div class="timeline">
+{% for item in include.items %}
+  <div class="timeline-entry">
+    <div class="timeline-dates">{{ item.dates }}</div>
+    <div class="timeline-text">
+      <strong>{{ item.title }}</strong><br>
+      {{ item.place }}{% if item.detail %}<br>
+      {{ item.detail }}{% endif %}
+    </div>
+  </div>
+{% endfor %}
+</div>
