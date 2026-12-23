@@ -11,7 +11,11 @@
       <div class="content">
         {%- include content.html -%}
       </div>
-      <a class="thanks" href="{{ site.thanks_url }}">Thanks</a>
+      <div class="thanks">
+        {%- for url in site.thanks_urls %}
+        {% unless forloop.first %}and {% endunless %}<a href="{{ url }}">Thanks</a>
+        {%- endfor %}
+      </div>
     </div>
   </body>
 </html>
